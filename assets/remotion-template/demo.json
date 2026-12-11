@@ -1,0 +1,108 @@
+{
+  "width": 1600,
+  "height": 1000,
+  "fps": 60,
+  "duration": 7,
+  "scene": {
+    "width": 1280,
+    "height": 720
+  },
+  "stage": {
+    "x": 64,
+    "y": 86,
+    "width": 1472,
+    "height": 828
+  },
+  "mode": "custom",
+  "appearance": {
+    "background": "radial-gradient(ellipse at 15% 0%, #467e8a 0%, #313b51 35%, #202127 73%)",
+    "accent": "#1458da",
+    "cursorSize": 36,
+    "captionSize": 29,
+    "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+  },
+  "camera": [
+    {
+      "at": 0,
+      "cx": 640,
+      "cy": 360,
+      "zoom": 1
+    },
+    {
+      "at": 0.8,
+      "cx": 640,
+      "cy": 360,
+      "zoom": 1
+    },
+    {
+      "at": 1.65,
+      "cx": 837,
+      "cy": 260,
+      "zoom": 1.65
+    },
+    {
+      "at": 4.9,
+      "cx": 837,
+      "cy": 260,
+      "zoom": 1.65
+    },
+    {
+      "at": 5.8,
+      "cx": 640,
+      "cy": 360,
+      "zoom": 1
+    }
+  ],
+  "cursor": [
+    {
+      "at": 0,
+      "x": 1100,
+      "y": 605
+    },
+    {
+      "at": 1.6,
+      "x": 1100,
+      "y": 605
+    },
+    {
+      "at": 2.85,
+      "x": 574,
+      "y": 208,
+      "curve": -24
+    },
+    {
+      "at": 4.45,
+      "x": 574,
+      "y": 208
+    },
+    {
+      "at": 5.35,
+      "x": 906,
+      "y": 573,
+      "curve": 18
+    }
+  ],
+  "clicks": [
+    {
+      "at": 3.2,
+      "x": 574,
+      "y": 208
+    }
+  ],
+  "states": [
+    {
+      "at": 0,
+      "value": {
+        "selected": false
+      }
+    },
+    {
+      "at": 3.2,
+      "value": {
+        "selected": true
+      }
+    }
+  ],
+  "screens": [],
+  "captions": []
+}

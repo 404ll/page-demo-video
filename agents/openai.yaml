@@ -1,0 +1,4 @@
+interface:
+  display_name: "页面操作演示视频"
+  short_description: "根据网站和操作描述，制作含平滑鼠标、镜头与关键 CTA 彩带的视频"
+  default_prompt: "使用 $page-demo-video，根据这个网站和操作过程制作演示视频，按需重绘关键界面，默认无配乐。"
